@@ -1,0 +1,20 @@
+{
+  "name": "keyboard",
+  "package": "keyboard",
+  "version": "1.0.0",
+  "title": "مكتبة keyboard — مكتبة keyboard للغة APL للغة APL",
+  "description": "مكتبة keyboard للغة APL. كلمات عربية للغة APL تلف حزمة keyboard.",
+  "entry": "keyboard_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "keyboard"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "keyboard"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-keyboard"
+}
