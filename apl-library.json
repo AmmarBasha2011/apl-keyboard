@@ -3,7 +3,7 @@
  "package": "keyboard",
  "version": "1.0.0",
  "title": "مكتبة keyboard للغة APL",
- "description": "مكتبة keyboard للغة APL. كلمات عربية للغة APL تلف حزمة keyboard.",
+ "description": "التقاط أحداث لوحة المفاتيح ومحاكاتها بأسماء عربية: الاختصارات والكلمات والاختصارات النصية.",
  "entry": "keyboard_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
